@@ -3,6 +3,24 @@ Roothelper will aid in the process of privilege escalation on a Linux system tha
 
 The credits for the scripts it fetches go to their original authors.
 
+---
+
+### Hex Post Note
+
+If you'd like a more stealthy ingress I have obfuscated the original RootHelper script
+one time with the following schemes encode/xor_non_null -> compress/gunzip. And another 
+time with the same schemes but with base64 over the resultant shell script. For your
+convenience i have posted both as gists
+
+b64 [here](https://gist.githubusercontent.com/Ex-Post-Facto/cab98944d6bbe1eddefa17c83d51d933/raw/2ea57b741a4e3410a0efa4f347ceb39dd6638ae6/base64)
+
+And the other variant [here](url) respectively
+
+/Hex_Post_Note
+
+---
+
+
 ## Update
 
 Latest update has added a brand new Helper script. Details below. 
