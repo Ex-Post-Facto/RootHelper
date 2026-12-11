@@ -14,7 +14,7 @@ convenience i have posted both as gists
 
 b64 [here](https://gist.githubusercontent.com/Ex-Post-Facto/cab98944d6bbe1eddefa17c83d51d933/raw/2ea57b741a4e3410a0efa4f347ceb39dd6638ae6/base64)
 
-And the other variant [here](url) respectively
+And the other variant [here](https://gist.githubusercontent.com/Ex-Post-Facto/c759617c51c46f01d38a897ca1d30f3c/raw/b35024c5621b5bae22b278d50427d1a48c145373/RH_xor_cmprs.sh) respectively
 
 /Hex_Post_Note
 
